@@ -1,2 +1,2 @@
 # Будущие аппликации на блокчейне
-* [Криптокотята](https://github.com/BeamMW/beam-dapps/wiki/Crypto-Kittens)
+* [Криптокотики](https://github.com/BeamMW/beam-dapps/wiki/Crypto-Cats)
