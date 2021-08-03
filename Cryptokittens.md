@@ -32,7 +32,7 @@ and the rarity of those species
 Each new player is shipped F (probably 1-3) kittens of different species as starter capital when he first enters. Perhaps the 3 starter kittens can be made the same and release F starter species for that. 
 
 **TODO:**
-- ship starting kittens to the user (~~randomly or~~~ F special starting species)
+- ship starting kittens to the user (~~randomly or~~ F special starting species)
 
 ## For future reference:😼
 The user should be able to sell the kitten to another user for a certain amount, which will be calculated based on how many members of the species have already been distributed. The initial value of kittens at the time when no member of the species has been given out will be calculated based on the rarity of the species.
